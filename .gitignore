@@ -1,0 +1,9 @@
+# Ignore everything by default, only keep source files and directories.
+# This also skips compiled binaries (extensionless ELF executables) and
+# stray empty files (i, j, n, op, q, s) without needing to list them.
+*
+!*/
+!*.cpp
+!*.h
+!*.hpp
+!.gitignore
